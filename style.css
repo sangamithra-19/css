@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: green;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+section {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+section h2 {
+    text-align: center;
+    color: green;
+    margin-bottom: 20px;
+}
+
+#home {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+#home h2 {
+    text-align: left;
+    font-size: 35px;
+}
+
+#home p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#home img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#home a {
+    display: inline-block;
+    background-color: orange;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#home a:hover {
+    background-color: darkorange;
+}
+
+#categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+#categories h2 {
+    grid-column: 1 / 5;
+}
+
+#categories h3 {
+    text-align: center;
+    background-color: green;
+    color: white;
+    padding: 10px;
+}
+
+#categories img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+section ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    list-style-type: none;
+}
+
+section li {
+    background-color: #e5f5e5;
+    padding: 15px;
+    border: 1px solid lightgreen;
+    border-radius: 5px;
+}
+
+#offers table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#offers th {
+    background-color: green;
+    color: white;
+    padding: 12px;
+}
+
+#offers td {
+    padding: 12px;
+    text-align: center;
+}
+
+#offers tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+#offers tr:hover {
+    background-color: #ffffcc;
+}
+
+form {
+    width: 100%;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="tel"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: green;
+    outline: none;
+}
+
+form input[type="submit"] {
+    background-color: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form input[type="reset"] {
+    background-color: gray;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form input[type="submit"]:hover {
+    background-color: darkgreen;
+}
+
+form input[type="reset"]:hover {
+    background-color: black;
+}
+
+footer {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: yellow;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #home {
+        grid-template-columns: 1fr;
+    }
+
+    #categories {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #categories h2 {
+        grid-column: 1 / 3;
+    }
+
+    section ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 450px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #categories {
+        grid-template-columns: 1fr;
+    }
+
+    #categories h2 {
+        grid-column: 1;
+    }
+
+    #home h2 {
+        font-size: 28px;
+    }
+}
+```
